@@ -1,0 +1,6 @@
+reviews:
+  auto_review:
+    enabled: true
+knowledge_base:
+  web_search:
+    enabled: true

